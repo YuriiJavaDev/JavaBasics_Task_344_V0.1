@@ -24,7 +24,11 @@ Declaring an interface in Java is very simple. The **interface** keyword is used
 
 #### Interface Example
 
-![image.png](attachment:e46fe85d-0605-4058-8a14-f9a7982d53b4:image.png)
+```java
+public interface Movable {
+    void move(int x, int y);
+}
+```
 
 - Here we declared the **Movable** interface (can be translated as "movable" or "able to move").
 - Inside, the **move(int x, int y)** method is declared. There is no method body—only a signature. This is the "contract": "If you implement **Movable**, be kind enough to implement **move**."
